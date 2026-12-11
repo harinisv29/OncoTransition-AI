@@ -1,0 +1,50 @@
+[
+  {
+    "id": "esme-pfs",
+    "title": "Association between progression-free survival and overall survival in women receiving first-line treatment for metastatic breast cancer",
+    "authors": "Courtinard, Gourgou, Jacot et al.",
+    "year": 2023,
+    "doi": "10.1186/s12916-023-02754-5",
+    "url": "https://link.springer.com/article/10.1186/s12916-023-02754-5",
+    "license": "CC BY 4.0",
+    "section": "Methods; Table 1; Figure 3",
+    "cohort": "Women treated in 18 French comprehensive cancer centers, diagnosed 2008–2017",
+    "sample_size": 20033,
+    "statistic": "Median age 60; bone metastases 57.9%; median real-world first-line PFS 10.6 months overall, 6.0 months triple-negative and 11.9 months HR+/HER2−.",
+    "passage": "The ESME study defined first-line real-world progression-free survival separately from overall survival and stratified results by receptor subtype. Median first-line progression-free survival was 10.6 months overall and 6.0 months for triple-negative disease.",
+    "limits": "Progression-free survival and time to second-line treatment initiation are different endpoints. Historical French cohort.",
+    "tags": "age bone subtype progression response PD first line"
+  },
+  {
+    "id": "esme-outcomes",
+    "title": "Contemporary outcomes of metastatic breast cancer among 22,000 women from the multicentre ESME cohort 2008–2016",
+    "authors": "Deluche et al.",
+    "year": 2020,
+    "doi": "10.1016/j.ejca.2020.01.016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32135312/",
+    "license": "Public abstract; own paraphrase",
+    "section": "Abstract; Methods and Results",
+    "cohort": "Women with metastatic breast cancer in the extended ESME cohort, 2008–2016",
+    "sample_size": 22109,
+    "statistic": "Reported major subtype counts 13,656 HR+/HER2−, 4,017 HER2+, 2,963 triple-negative.",
+    "passage": "Performance status, visceral involvement and three or more metastatic sites were among prognostic characteristics examined in the historic ESME analysis. These findings concern survival at the cohort level.",
+    "limits": "Subtype probabilities normalize the three reported counts. Survival associations do not establish the direction or magnitude of second-line initiation risk.",
+    "tags": "ECOG liver visceral burden metastatic sites performance subtype"
+  },
+  {
+    "id": "esme-era",
+    "title": "Evolution of overall survival and receipt of new therapies by subtype among 20,446 metastatic breast cancer patients in the 2008–2017 ESME cohort",
+    "authors": "Grinda et al.",
+    "year": 2021,
+    "doi": "10.1016/j.esmoop.2021.100114",
+    "url": "https://doi.org/10.1016/j.esmoop.2021.100114",
+    "license": "Publicly accessible article; own paraphrase",
+    "section": "Results and treatment exposure",
+    "cohort": "French ESME, diagnosis 2008–2017",
+    "sample_size": 20446,
+    "statistic": "Study evaluated changes by diagnosis year in utilization of new therapies and survival by subtype.",
+    "passage": "Patterns of systemic therapy changed during the ESME period. Subtype and treatment era are important context when interpreting results from historical metastatic cohorts.",
+    "limits": "Simulated era weights and drug class assignments are assumptions. The simulation does not reproduce the later treatment landscape.",
+    "tags": "era CDK4/6 regimen endocrine HER2 first line ribociclib"
+  }
+]

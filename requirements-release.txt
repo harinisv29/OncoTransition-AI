@@ -1,0 +1,13 @@
+# Windows CPython 3.11. Install PyTorch from its CPU index first.
+fastapi==0.166.0
+uvicorn==0.56.0
+pydantic==2.14.4
+pypdf==6.21.4
+reportlab==5.1.3
+httpx==0.29.0
+numpy==1.26.4
+pandas==2.3.3
+pyarrow==19.0.1
+faiss-cpu==1.10.0
+sentence-transformers==4.1.0
+playwright==1.65.3
